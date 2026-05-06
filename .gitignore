@@ -1,0 +1,41 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor and IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Image source files — keep only web-ready output
+*.psd
+*.ai
+*.xcf
+*.sketch
+*.fig
+*.afphoto
+*.afdesign
+*.kra
+
+# Working scratch
+**/originals/
+**/scratch/
+**/wip/
+*.tmp
+*.bak
+
+# Anything but the formats nginx is happy to serve
+*.tiff
+*.tif
+*.bmp
+*.heic
+*.raw
+
+# Logs and OS junk
+*.log
+Thumbs.db
+desktop.ini
